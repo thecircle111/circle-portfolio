@@ -474,6 +474,7 @@
   window.addEventListener('scroll', updateLogo, {passive:true});
   window.addEventListener('resize', function(){ cacheHero(); updateLogo(); });
   window.addEventListener('load', function(){ cacheHero(); updateLogo(); });
+  window.addEventListener('load', function(){ openPopup(); });
   cacheHero();
   updateLogo();
 </script>
